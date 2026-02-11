@@ -3,4 +3,7 @@ class Task{
     Task(String t){
 	this.title=t;
     }
+    void print(){
+	System.out.println(title);
+    }
 }
